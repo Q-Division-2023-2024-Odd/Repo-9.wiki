@@ -1,6 +1,37 @@
 |Image:|Your Image|
 |------|----------|
 |Name:|Swetha Kadabgaon|
+|Address:|Sedam, Gulbarga|
+|Email:|01fe23bcs270@kletech.ac.in|
+|Hobbbies:|Painting|
+|Special Skill:|None|
+|Github:|Swethakadabgaon27|
+|Linkedin:|None|
+
+|Image:|Your Image|
+|------|----------|
+|Name:|Saniyanaz Momin|
+|Address:|Hukkeri,Belgaum|
+|Email:|01fe23bcs273@kletech.ac.in|
+|Hobbies:|Watching documentaries,series|
+|Special Skill:|none|
+|Github:|Saniyanaz177|
+|Linkedin:|None|
+
+|Image:|Your Image|
+|------|----------|
+
+|Name:|Sahana Gyanappanavar|
+|Address:||
+|Email:|o1fe23bec284@kletech.ac.in|
+|Hobbies:||
+|Special Skill:|none|
+|Github:||
+|Linkedin:|none|
+
+|Image:|Your Image|
+|------|----------|
+|Name:||
 |Address:||
 |Email:||
 |Interests:||
@@ -10,37 +41,7 @@
 
 |Image:|Your Image|
 |------|----------|
-|Name:|Swetha Kadabgaon|
-|Address:||
-|Email:||
-|Interests:||
-|Special Skill:||
-|Github:||
-|Linkedin:||
-
-|Image:|Your Image|
-|------|----------|
-|Name:|Swetha Kadabgaon|
-|Address:||
-|Email:||
-|Interests:||
-|Special Skill:||
-|Github:||
-|Linkedin:||
-
-|Image:|Your Image|
-|------|----------|
-|Name:|Swetha Kadabgaon|
-|Address:||
-|Email:||
-|Interests:||
-|Special Skill:||
-|Github:||
-|Linkedin:||
-
-|Image:|Your Image|
-|------|----------|
-|Name:|Swetha Kadabgaon|
+|Name:||
 |Address:||
 |Email:||
 |Interests:||
