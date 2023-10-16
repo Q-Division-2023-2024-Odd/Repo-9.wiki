@@ -18,7 +18,7 @@
 |Github:|Saniyanaz177|
 |Linkedin:|None|
 
-|Image:|your image|
+|Image:|![image](https://github.com/Q-Division-2023-2024-Odd/Repo-9/assets/146338029/3e9ea3b4-fcd0-4267-a13f-ed7f48fd43a4)|
 |------|----------|
 |Name:|Sahana Gyanappanavar|
 |Address:|Kalaghatagi, Dharwad|
