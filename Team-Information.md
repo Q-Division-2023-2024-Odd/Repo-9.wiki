@@ -3,7 +3,7 @@
 |Name:|Swetha Kadabgaon|
 |Address:|Sedam, Gulbarga|
 |Email:|01fe23bcs270@kletech.ac.in|
-|Hobbbies:|Painting|
+|Hobbbies:|Painting,Listening to music|
 |Special Skill:|None|
 |Github:|Swethakadabgaon27|
 |Linkedin:|None|
@@ -20,13 +20,12 @@
 
 |Image:|Your Image|
 |------|----------|
-
 |Name:|Sahana Gyanappanavar|
-|Address:||
+|Address:|Kalaghatagi, Dharwad|
 |Email:|o1fe23bec284@kletech.ac.in|
-|Hobbies:||
-|Special Skill:|none|
-|Github:||
+|Hobbies:|Watching movies|
+|Special Skill:|Drawing|
+|Github:|Sahana_gyanappanavar|
 |Linkedin:|none|
 
 |Image:|Your Image|
