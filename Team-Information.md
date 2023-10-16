@@ -18,7 +18,7 @@
 |Github:|Saniyanaz177|
 |Linkedin:|None|
 
-|Image:|Your Image|
+|Image:|your image|
 |------|----------|
 |Name:|Sahana Gyanappanavar|
 |Address:|Kalaghatagi, Dharwad|
